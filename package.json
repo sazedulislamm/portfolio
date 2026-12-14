@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && next dev",
-    "start": "node init && next start",
-    "start:dev": "node init && next dev",
-    "build": "node init && next build && npx opennextjs-cloudflare build --skipNextBuild",
+    "dev": "next dev",
+    "start": "next start",
+    "start:dev": "next dev",
+    "build": "next build && npx opennextjs-cloudflare build --skipNextBuild",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "seed:d1": "node ./scripts/seed-d1.mjs",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare upload && wrangler versions deploy"
